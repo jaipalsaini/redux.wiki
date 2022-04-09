@@ -1,3 +1,4 @@
-[[home]]
-  [[hoem]]
-[[installation]]
+I am sidebar
+* [[home]]
+    * [[hoem]]
+* [[installation]]
