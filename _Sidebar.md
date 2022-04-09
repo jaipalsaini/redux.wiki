@@ -1,4 +1,4 @@
 I am sidebar
 * [[home]]
-    * [[hoem]]
+    * [[Home]]
 * [[installation]]
