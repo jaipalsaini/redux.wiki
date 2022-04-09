@@ -3,3 +3,6 @@
 # Contributed 
 
 # Alternative Method
+
+
+go [[home]]
